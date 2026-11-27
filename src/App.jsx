@@ -247,9 +247,7 @@ export default function App() {
 
       <footer className="relative z-10 w-full max-w-[1340px] mx-auto px-4 sm:px-6 md:px-8 py-7 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left gap-2 font-mono text-[11px] sm:text-xs text-slate-400">
         <div>© 2026 VIKAS VASHISTHA // BENGALURU, KARNATAKA, IN</div>
-        <div>
-          STACK: <span className="text-[var(--accent)]">REACT 18 + VITE + TAILWIND + THREE.JS</span>
-        </div>
+        
       </footer>
 
       {/* Modals & Toast */}
