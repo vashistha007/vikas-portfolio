@@ -111,7 +111,7 @@ export default function HoloIdentityCard({ spectrum, onChangeSpectrum, onToast }
             </div>
             <div className="bg-white/[0.04] border border-white/10 rounded-xl p-3">
               <span className="block font-mono text-[10px] text-slate-400 mb-1">PRIMARY CORE</span>
-              <strong className="font-display text-base sm:text-lg text-emerald-300">JAVA</strong>
+              <strong className="font-display text-base sm:text-lg text-emerald-300">JAVA, C++</strong>
             </div>
           </div>
         </>
