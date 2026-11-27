@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #ff2a55;
+  --accent-alt: #ff8a3d;
+  --accent-secondary: #38bdf8;
+  --accent-glow: rgba(255, 42, 85, 0.45);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #04050a;
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Syne', sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+.hyper-gradient {
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-alt) 55%, #ffd166 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+  background-size: 46px 46px;
+}
+
+.scanlines {
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.14) 50%);
+  background-size: 100% 4px;
+}
+
+.cyber-barcode {
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.6) 0px,
+    rgba(255, 255, 255, 0.6) 2px,
+    transparent 2px,
+    transparent 5px,
+    var(--accent) 5px,
+    var(--accent) 8px,
+    transparent 8px,
+    transparent 12px
+  );
+}
+
+@keyframes eqPulse {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.eq-bar-1 { animation: eqPulse 0.7s ease-in-out infinite; }
+.eq-bar-2 { animation: eqPulse 0.55s ease-in-out 0.15s infinite; }
+.eq-bar-3 { animation: eqPulse 0.8s ease-in-out 0.3s infinite; }
