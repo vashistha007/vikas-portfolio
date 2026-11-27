@@ -107,7 +107,7 @@ export default function App() {
                 <Atom className="w-3.5 h-3.5 shrink-0" /> SYSTEM ENGINEER @ TCS
               </span>
               <span className="text-slate-300/80 tracking-wide">
-                JAVA 21 • SPRING BOOT • PLAYWRIGHT BDD
+                JAVA  • SPRING BOOT • AUTOMATION
               </span>
             </div>
 

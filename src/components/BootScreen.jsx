@@ -36,7 +36,7 @@ export default function BootScreen({ onComplete }) {
 
         <div className="text-xs text-slate-400 space-y-1.5 mb-5">
           <div>[OK] Mounting 1,500-Node WebGL Spatial Singularity...</div>
-          <div>[OK] Initializing Java 21 &amp; Spring Boot Telemetry...</div>
+          <div>[OK] Initializing Java &amp; Spring Boot Telemetry...</div>
           <div>[OK] Booting Holographic Cyber Pass &amp; Neural CLI...</div>
         </div>
 
